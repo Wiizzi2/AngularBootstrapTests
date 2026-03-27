@@ -1,0 +1,6 @@
+
+.carousel-item img {
+    height: 800px;         /* Defina a altura fixa desejada */
+    object-fit: cover;     /* Faz a imagem preencher o espaço sem distorcer (corta as sobras) */
+    object-position: top;  /* Foca na parte superior (bom para personagens como o Gojo) */
+}
